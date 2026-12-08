@@ -1,0 +1,39 @@
+source,product_name,price,rating,in_stock,scraped_date
+Computers,Packard 255 G2,416.99,,,2026-12-07
+Computers,Aspire E1-510,306.99,,,2026-12-07
+Computers,ThinkPad T540p,1178.99,,,2026-12-07
+Computers,ProBook,739.99,,,2026-12-07
+Computers,ThinkPad X240,1311.99,,,2026-12-07
+Computers,Aspire E1-572G,581.99,,,2026-12-07
+Computers,ThinkPad Yoga,1033.99,,,2026-12-07
+Computers,Pavilion,609.99,,,2026-12-07
+Computers,Inspiron 15,745.99,,,2026-12-07
+Computers,Dell XPS 13,1281.99,,,2026-12-07
+Computers,ThinkPad X230,1244.99,,,2026-12-07
+Computers,HP 250 G3,520.99,,,2026-12-07
+Computers,HP 350 G1,577.99,,,2026-12-07
+Computers,Asus VivoBook...,399.0,,,2026-12-07
+Computers,Dell Vostro 15,488.78,,,2026-12-07
+Computers,Acer Spin 5,564.98,,,2026-12-07
+Computers,Acer Aspire A5...,679.0,,,2026-12-07
+Computers,Dell Inspiron...,679.0,,,2026-12-07
+Computers,Asus ROG STRIX...,799.0,,,2026-12-07
+Computers,Acer Nitro 5 A...,809.0,,,2026-12-07
+Computers,Lenovo ThinkPa...,999.0,,,2026-12-07
+Computers,Lenovo Legion...,1149.0,,,2026-12-07
+Computers,Asus ROG Strix...,1769.0,,,2026-12-07
+Laptops,Dell Inspiron 15,599.99,4.2,True,2026-12-07
+Laptops,HP Pavilion 14,649.99,4.3,True,2026-12-07
+Laptops,Lenovo IdeaPad Slim 3,529.99,4.1,True,2026-12-07
+Laptops,ASUS Vivobook 15,579.99,4.4,False,2026-12-07
+Laptops,Acer Aspire 5,699.99,4.0,True,2026-12-07
+Laptops,Apple MacBook Air M2,999.99,4.8,True,2026-12-07
+Laptops,Lenovo ThinkPad E14,799.99,4.5,False,2026-12-07
+Laptops,HP Victus Gaming 15,899.99,4.4,True,2026-12-07
+Laptops,ASUS TUF Gaming F15,1099.99,4.6,True,2026-12-07
+Laptops,Dell Vostro 3520,549.99,4.0,True,2026-12-07
+Laptops,Acer Nitro 5,949.99,4.5,False,2026-12-07
+Laptops,MSI Modern 14,729.99,4.2,True,2026-12-07
+Laptops,Samsung Galaxy Book 4,849.99,4.3,True,2026-12-07
+Laptops,Lenovo Yoga Slim 6,899.99,4.5,True,2026-12-07
+Laptops,HP Envy x360,1049.99,4.6,False,2026-12-07

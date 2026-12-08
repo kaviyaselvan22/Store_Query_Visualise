@@ -1,0 +1,23 @@
+STORE PRICE ANALYSIS REPORT
+========================================
+Observation Period: 2026-11-24 to 2026-12-07
+Total Observation Days: 14
+Total Historical Records: 532
+
+WEBSITE SUMMARY
+----------------------------------------
+Computers: 23 products, Average Price: $821.24
+Laptops: 15 products, Average Price: $792.66
+
+PRICE MOVEMENTS
+----------------------------------------
+Price drops of at least 10%: 0
+Price increases of at least 10%: 0
+New Products: 0
+Removed Products: 0
+
+BIGGEST PRICE REDUCTION
+----------------------------------------
+Product: Asus VivoBook...
+Website: Computers
+Price Change: -4.7%

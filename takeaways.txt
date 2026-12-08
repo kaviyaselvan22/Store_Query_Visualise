@@ -1,0 +1,17 @@
+**Chart 1 – Product Price Trend**
+
+The selected product's price changed over the 14-day observation period. The moving average helps identify the overall price trend.
+
+**Chart 2 – Website Price Index**
+
+The website price index compares average product prices with the starting day, where the index value is 100.
+
+**Chart 3 – Biggest Price Changes**
+
+The chart highlights products with the largest percentage price reductions and increases during the observation period.
+
+**Chart 4 – Daily Price Activity**
+
+The chart shows how many products experienced a price change each day for each website.
+
+**Note:** The historical prices used in this project are simulated for practice and do not represent actual market price movements.

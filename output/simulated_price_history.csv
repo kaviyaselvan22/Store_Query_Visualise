@@ -1,0 +1,533 @@
+source,product_name,price,rating,in_stock,scraped_date
+Computers,Packard 255 G2,417.48,,,2026-11-24
+Computers,Packard 255 G2,435.77,,,2026-11-25
+Computers,Packard 255 G2,402.15,,,2026-11-26
+Computers,Packard 255 G2,435.7,,,2026-11-27
+Computers,Packard 255 G2,409.14,,,2026-11-28
+Computers,Packard 255 G2,413.79,,,2026-11-29
+Computers,Packard 255 G2,430.65,,,2026-11-30
+Computers,Packard 255 G2,413.2,,,2026-12-01
+Computers,Packard 255 G2,419.06,,,2026-12-02
+Computers,Packard 255 G2,397.29,,,2026-12-03
+Computers,Packard 255 G2,427.56,,,2026-12-04
+Computers,Packard 255 G2,418.58,,,2026-12-05
+Computers,Packard 255 G2,409.89,,,2026-12-06
+Computers,Packard 255 G2,416.99,,,2026-12-07
+Computers,Aspire E1-510,315.84,,,2026-11-24
+Computers,Aspire E1-510,300.95,,,2026-11-25
+Computers,Aspire E1-510,305.56,,,2026-11-26
+Computers,Aspire E1-510,295.76,,,2026-11-27
+Computers,Aspire E1-510,304.02,,,2026-11-28
+Computers,Aspire E1-510,297.89,,,2026-11-29
+Computers,Aspire E1-510,299.69,,,2026-11-30
+Computers,Aspire E1-510,314.68,,,2026-12-01
+Computers,Aspire E1-510,300.25,,,2026-12-02
+Computers,Aspire E1-510,306.54,,,2026-12-03
+Computers,Aspire E1-510,321.75,,,2026-12-04
+Computers,Aspire E1-510,321.16,,,2026-12-05
+Computers,Aspire E1-510,313.89,,,2026-12-06
+Computers,Aspire E1-510,306.99,,,2026-12-07
+Computers,ThinkPad T540p,1183.85,,,2026-11-24
+Computers,ThinkPad T540p,1152.69,,,2026-11-25
+Computers,ThinkPad T540p,1138.98,,,2026-11-26
+Computers,ThinkPad T540p,1234.39,,,2026-11-27
+Computers,ThinkPad T540p,1180.88,,,2026-11-28
+Computers,ThinkPad T540p,1133.7,,,2026-11-29
+Computers,ThinkPad T540p,1193.55,,,2026-11-30
+Computers,ThinkPad T540p,1211.61,,,2026-12-01
+Computers,ThinkPad T540p,1192.31,,,2026-12-02
+Computers,ThinkPad T540p,1228.19,,,2026-12-03
+Computers,ThinkPad T540p,1124.71,,,2026-12-04
+Computers,ThinkPad T540p,1182.36,,,2026-12-05
+Computers,ThinkPad T540p,1174.2,,,2026-12-06
+Computers,ThinkPad T540p,1178.99,,,2026-12-07
+Computers,ProBook,707.6,,,2026-11-24
+Computers,ProBook,750.45,,,2026-11-25
+Computers,ProBook,766.08,,,2026-11-26
+Computers,ProBook,746.87,,,2026-11-27
+Computers,ProBook,722.24,,,2026-11-28
+Computers,ProBook,765.14,,,2026-11-29
+Computers,ProBook,740.69,,,2026-11-30
+Computers,ProBook,740.8,,,2026-12-01
+Computers,ProBook,758.71,,,2026-12-02
+Computers,ProBook,713.94,,,2026-12-03
+Computers,ProBook,763.64,,,2026-12-04
+Computers,ProBook,753.55,,,2026-12-05
+Computers,ProBook,761.23,,,2026-12-06
+Computers,ProBook,739.99,,,2026-12-07
+Computers,ThinkPad X240,1271.53,,,2026-11-24
+Computers,ThinkPad X240,1351.66,,,2026-11-25
+Computers,ThinkPad X240,1271.49,,,2026-11-26
+Computers,ThinkPad X240,1257.09,,,2026-11-27
+Computers,ThinkPad X240,1358.6,,,2026-11-28
+Computers,ThinkPad X240,1359.39,,,2026-11-29
+Computers,ThinkPad X240,1361.39,,,2026-11-30
+Computers,ThinkPad X240,1308.3,,,2026-12-01
+Computers,ThinkPad X240,1282.35,,,2026-12-02
+Computers,ThinkPad X240,1247.32,,,2026-12-03
+Computers,ThinkPad X240,1331.11,,,2026-12-04
+Computers,ThinkPad X240,1340.84,,,2026-12-05
+Computers,ThinkPad X240,1356.02,,,2026-12-06
+Computers,ThinkPad X240,1311.99,,,2026-12-07
+Computers,Aspire E1-572G,569.3,,,2026-11-24
+Computers,Aspire E1-572G,565.42,,,2026-11-25
+Computers,Aspire E1-572G,590.1,,,2026-11-26
+Computers,Aspire E1-572G,599.74,,,2026-11-27
+Computers,Aspire E1-572G,608.98,,,2026-11-28
+Computers,Aspire E1-572G,561.65,,,2026-11-29
+Computers,Aspire E1-572G,580.95,,,2026-11-30
+Computers,Aspire E1-572G,604.96,,,2026-12-01
+Computers,Aspire E1-572G,577.49,,,2026-12-02
+Computers,Aspire E1-572G,587.2,,,2026-12-03
+Computers,Aspire E1-572G,554.32,,,2026-12-04
+Computers,Aspire E1-572G,592.09,,,2026-12-05
+Computers,Aspire E1-572G,606.38,,,2026-12-06
+Computers,Aspire E1-572G,581.99,,,2026-12-07
+Computers,ThinkPad Yoga,1067.78,,,2026-11-24
+Computers,ThinkPad Yoga,1073.85,,,2026-11-25
+Computers,ThinkPad Yoga,1050.57,,,2026-11-26
+Computers,ThinkPad Yoga,1007.68,,,2026-11-27
+Computers,ThinkPad Yoga,1061.75,,,2026-11-28
+Computers,ThinkPad Yoga,1004.18,,,2026-11-29
+Computers,ThinkPad Yoga,1068.24,,,2026-11-30
+Computers,ThinkPad Yoga,988.78,,,2026-12-01
+Computers,ThinkPad Yoga,1067.65,,,2026-12-02
+Computers,ThinkPad Yoga,999.3,,,2026-12-03
+Computers,ThinkPad Yoga,1021.08,,,2026-12-04
+Computers,ThinkPad Yoga,1015.04,,,2026-12-05
+Computers,ThinkPad Yoga,1053.77,,,2026-12-06
+Computers,ThinkPad Yoga,1033.99,,,2026-12-07
+Computers,Pavilion,590.38,,,2026-11-24
+Computers,Pavilion,603.66,,,2026-11-25
+Computers,Pavilion,579.85,,,2026-11-26
+Computers,Pavilion,595.5,,,2026-11-27
+Computers,Pavilion,605.18,,,2026-11-28
+Computers,Pavilion,585.95,,,2026-11-29
+Computers,Pavilion,618.11,,,2026-11-30
+Computers,Pavilion,602.7,,,2026-12-01
+Computers,Pavilion,623.73,,,2026-12-02
+Computers,Pavilion,619.38,,,2026-12-03
+Computers,Pavilion,605.79,,,2026-12-04
+Computers,Pavilion,632.4,,,2026-12-05
+Computers,Pavilion,618.05,,,2026-12-06
+Computers,Pavilion,609.99,,,2026-12-07
+Computers,Inspiron 15,769.14,,,2026-11-24
+Computers,Inspiron 15,734.19,,,2026-11-25
+Computers,Inspiron 15,749.25,,,2026-11-26
+Computers,Inspiron 15,723.33,,,2026-11-27
+Computers,Inspiron 15,783.0,,,2026-11-28
+Computers,Inspiron 15,726.83,,,2026-11-29
+Computers,Inspiron 15,727.85,,,2026-11-30
+Computers,Inspiron 15,714.15,,,2026-12-01
+Computers,Inspiron 15,727.92,,,2026-12-02
+Computers,Inspiron 15,765.62,,,2026-12-03
+Computers,Inspiron 15,760.75,,,2026-12-04
+Computers,Inspiron 15,718.29,,,2026-12-05
+Computers,Inspiron 15,736.76,,,2026-12-06
+Computers,Inspiron 15,745.99,,,2026-12-07
+Computers,Dell XPS 13,1271.85,,,2026-11-24
+Computers,Dell XPS 13,1303.14,,,2026-11-25
+Computers,Dell XPS 13,1276.34,,,2026-11-26
+Computers,Dell XPS 13,1293.08,,,2026-11-27
+Computers,Dell XPS 13,1325.54,,,2026-11-28
+Computers,Dell XPS 13,1311.02,,,2026-11-29
+Computers,Dell XPS 13,1264.68,,,2026-11-30
+Computers,Dell XPS 13,1275.37,,,2026-12-01
+Computers,Dell XPS 13,1265.03,,,2026-12-02
+Computers,Dell XPS 13,1231.96,,,2026-12-03
+Computers,Dell XPS 13,1243.95,,,2026-12-04
+Computers,Dell XPS 13,1254.27,,,2026-12-05
+Computers,Dell XPS 13,1258.16,,,2026-12-06
+Computers,Dell XPS 13,1281.99,,,2026-12-07
+Computers,ThinkPad X230,1221.71,,,2026-11-24
+Computers,ThinkPad X230,1254.54,,,2026-11-25
+Computers,ThinkPad X230,1303.71,,,2026-11-26
+Computers,ThinkPad X230,1279.19,,,2026-11-27
+Computers,ThinkPad X230,1281.24,,,2026-11-28
+Computers,ThinkPad X230,1277.27,,,2026-11-29
+Computers,ThinkPad X230,1257.06,,,2026-11-30
+Computers,ThinkPad X230,1296.99,,,2026-12-01
+Computers,ThinkPad X230,1268.6,,,2026-12-02
+Computers,ThinkPad X230,1245.03,,,2026-12-03
+Computers,ThinkPad X230,1192.34,,,2026-12-04
+Computers,ThinkPad X230,1243.55,,,2026-12-05
+Computers,ThinkPad X230,1209.24,,,2026-12-06
+Computers,ThinkPad X230,1244.99,,,2026-12-07
+Computers,HP 250 G3,501.85,,,2026-11-24
+Computers,HP 250 G3,521.31,,,2026-11-25
+Computers,HP 250 G3,535.84,,,2026-11-26
+Computers,HP 250 G3,510.31,,,2026-11-27
+Computers,HP 250 G3,534.99,,,2026-11-28
+Computers,HP 250 G3,522.33,,,2026-11-29
+Computers,HP 250 G3,502.71,,,2026-11-30
+Computers,HP 250 G3,545.21,,,2026-12-01
+Computers,HP 250 G3,515.87,,,2026-12-02
+Computers,HP 250 G3,510.32,,,2026-12-03
+Computers,HP 250 G3,539.07,,,2026-12-04
+Computers,HP 250 G3,501.42,,,2026-12-05
+Computers,HP 250 G3,533.16,,,2026-12-06
+Computers,HP 250 G3,520.99,,,2026-12-07
+Computers,HP 350 G1,559.95,,,2026-11-24
+Computers,HP 350 G1,571.78,,,2026-11-25
+Computers,HP 350 G1,562.49,,,2026-11-26
+Computers,HP 350 G1,597.71,,,2026-11-27
+Computers,HP 350 G1,571.64,,,2026-11-28
+Computers,HP 350 G1,605.43,,,2026-11-29
+Computers,HP 350 G1,585.23,,,2026-11-30
+Computers,HP 350 G1,589.18,,,2026-12-01
+Computers,HP 350 G1,579.23,,,2026-12-02
+Computers,HP 350 G1,566.95,,,2026-12-03
+Computers,HP 350 G1,571.95,,,2026-12-04
+Computers,HP 350 G1,603.48,,,2026-12-05
+Computers,HP 350 G1,560.72,,,2026-12-06
+Computers,HP 350 G1,577.99,,,2026-12-07
+Computers,Asus VivoBook...,418.48,,,2026-11-24
+Computers,Asus VivoBook...,409.31,,,2026-11-25
+Computers,Asus VivoBook...,393.41,,,2026-11-26
+Computers,Asus VivoBook...,404.65,,,2026-11-27
+Computers,Asus VivoBook...,394.25,,,2026-11-28
+Computers,Asus VivoBook...,394.27,,,2026-11-29
+Computers,Asus VivoBook...,399.15,,,2026-11-30
+Computers,Asus VivoBook...,379.72,,,2026-12-01
+Computers,Asus VivoBook...,398.74,,,2026-12-02
+Computers,Asus VivoBook...,417.82,,,2026-12-03
+Computers,Asus VivoBook...,390.44,,,2026-12-04
+Computers,Asus VivoBook...,408.9,,,2026-12-05
+Computers,Asus VivoBook...,396.72,,,2026-12-06
+Computers,Asus VivoBook...,399.0,,,2026-12-07
+Computers,Dell Vostro 15,474.57,,,2026-11-24
+Computers,Dell Vostro 15,508.58,,,2026-11-25
+Computers,Dell Vostro 15,465.16,,,2026-11-26
+Computers,Dell Vostro 15,479.18,,,2026-11-27
+Computers,Dell Vostro 15,513.17,,,2026-11-28
+Computers,Dell Vostro 15,477.15,,,2026-11-29
+Computers,Dell Vostro 15,505.84,,,2026-11-30
+Computers,Dell Vostro 15,493.95,,,2026-12-01
+Computers,Dell Vostro 15,503.74,,,2026-12-02
+Computers,Dell Vostro 15,495.15,,,2026-12-03
+Computers,Dell Vostro 15,482.07,,,2026-12-04
+Computers,Dell Vostro 15,501.53,,,2026-12-05
+Computers,Dell Vostro 15,465.64,,,2026-12-06
+Computers,Dell Vostro 15,488.78,,,2026-12-07
+Computers,Acer Spin 5,561.98,,,2026-11-24
+Computers,Acer Spin 5,557.74,,,2026-11-25
+Computers,Acer Spin 5,563.68,,,2026-11-26
+Computers,Acer Spin 5,543.94,,,2026-11-27
+Computers,Acer Spin 5,549.3,,,2026-11-28
+Computers,Acer Spin 5,568.49,,,2026-11-29
+Computers,Acer Spin 5,558.64,,,2026-11-30
+Computers,Acer Spin 5,581.46,,,2026-12-01
+Computers,Acer Spin 5,570.92,,,2026-12-02
+Computers,Acer Spin 5,585.39,,,2026-12-03
+Computers,Acer Spin 5,578.11,,,2026-12-04
+Computers,Acer Spin 5,570.73,,,2026-12-05
+Computers,Acer Spin 5,552.98,,,2026-12-06
+Computers,Acer Spin 5,564.98,,,2026-12-07
+Computers,Acer Aspire A5...,698.2,,,2026-11-24
+Computers,Acer Aspire A5...,662.11,,,2026-11-25
+Computers,Acer Aspire A5...,650.16,,,2026-11-26
+Computers,Acer Aspire A5...,710.43,,,2026-11-27
+Computers,Acer Aspire A5...,681.72,,,2026-11-28
+Computers,Acer Aspire A5...,697.6,,,2026-11-29
+Computers,Acer Aspire A5...,680.98,,,2026-11-30
+Computers,Acer Aspire A5...,686.58,,,2026-12-01
+Computers,Acer Aspire A5...,647.35,,,2026-12-02
+Computers,Acer Aspire A5...,657.73,,,2026-12-03
+Computers,Acer Aspire A5...,690.86,,,2026-12-04
+Computers,Acer Aspire A5...,683.79,,,2026-12-05
+Computers,Acer Aspire A5...,655.82,,,2026-12-06
+Computers,Acer Aspire A5...,679.0,,,2026-12-07
+Computers,Dell Inspiron...,709.69,,,2026-11-24
+Computers,Dell Inspiron...,655.53,,,2026-11-25
+Computers,Dell Inspiron...,679.7,,,2026-11-26
+Computers,Dell Inspiron...,654.83,,,2026-11-27
+Computers,Dell Inspiron...,693.76,,,2026-11-28
+Computers,Dell Inspiron...,663.81,,,2026-11-29
+Computers,Dell Inspiron...,654.16,,,2026-11-30
+Computers,Dell Inspiron...,648.17,,,2026-12-01
+Computers,Dell Inspiron...,656.92,,,2026-12-02
+Computers,Dell Inspiron...,658.07,,,2026-12-03
+Computers,Dell Inspiron...,681.51,,,2026-12-04
+Computers,Dell Inspiron...,675.68,,,2026-12-05
+Computers,Dell Inspiron...,710.05,,,2026-12-06
+Computers,Dell Inspiron...,679.0,,,2026-12-07
+Computers,Asus ROG STRIX...,835.29,,,2026-11-24
+Computers,Asus ROG STRIX...,822.69,,,2026-11-25
+Computers,Asus ROG STRIX...,812.71,,,2026-11-26
+Computers,Asus ROG STRIX...,826.57,,,2026-11-27
+Computers,Asus ROG STRIX...,834.06,,,2026-11-28
+Computers,Asus ROG STRIX...,760.86,,,2026-11-29
+Computers,Asus ROG STRIX...,768.49,,,2026-11-30
+Computers,Asus ROG STRIX...,787.84,,,2026-12-01
+Computers,Asus ROG STRIX...,766.53,,,2026-12-02
+Computers,Asus ROG STRIX...,806.95,,,2026-12-03
+Computers,Asus ROG STRIX...,779.85,,,2026-12-04
+Computers,Asus ROG STRIX...,780.17,,,2026-12-05
+Computers,Asus ROG STRIX...,782.09,,,2026-12-06
+Computers,Asus ROG STRIX...,799.0,,,2026-12-07
+Computers,Acer Nitro 5 A...,776.46,,,2026-11-24
+Computers,Acer Nitro 5 A...,828.49,,,2026-11-25
+Computers,Acer Nitro 5 A...,821.19,,,2026-11-26
+Computers,Acer Nitro 5 A...,817.62,,,2026-11-27
+Computers,Acer Nitro 5 A...,771.3,,,2026-11-28
+Computers,Acer Nitro 5 A...,803.29,,,2026-11-29
+Computers,Acer Nitro 5 A...,823.98,,,2026-11-30
+Computers,Acer Nitro 5 A...,781.2,,,2026-12-01
+Computers,Acer Nitro 5 A...,799.75,,,2026-12-02
+Computers,Acer Nitro 5 A...,770.15,,,2026-12-03
+Computers,Acer Nitro 5 A...,775.17,,,2026-12-04
+Computers,Acer Nitro 5 A...,786.06,,,2026-12-05
+Computers,Acer Nitro 5 A...,802.1,,,2026-12-06
+Computers,Acer Nitro 5 A...,809.0,,,2026-12-07
+Computers,Lenovo ThinkPa...,995.33,,,2026-11-24
+Computers,Lenovo ThinkPa...,1037.41,,,2026-11-25
+Computers,Lenovo ThinkPa...,980.68,,,2026-11-26
+Computers,Lenovo ThinkPa...,951.19,,,2026-11-27
+Computers,Lenovo ThinkPa...,1031.59,,,2026-11-28
+Computers,Lenovo ThinkPa...,955.23,,,2026-11-29
+Computers,Lenovo ThinkPa...,958.34,,,2026-11-30
+Computers,Lenovo ThinkPa...,1045.27,,,2026-12-01
+Computers,Lenovo ThinkPa...,1024.31,,,2026-12-02
+Computers,Lenovo ThinkPa...,982.8,,,2026-12-03
+Computers,Lenovo ThinkPa...,962.25,,,2026-12-04
+Computers,Lenovo ThinkPa...,987.68,,,2026-12-05
+Computers,Lenovo ThinkPa...,982.94,,,2026-12-06
+Computers,Lenovo ThinkPa...,999.0,,,2026-12-07
+Computers,Lenovo Legion...,1192.02,,,2026-11-24
+Computers,Lenovo Legion...,1139.66,,,2026-11-25
+Computers,Lenovo Legion...,1100.98,,,2026-11-26
+Computers,Lenovo Legion...,1198.04,,,2026-11-27
+Computers,Lenovo Legion...,1163.05,,,2026-11-28
+Computers,Lenovo Legion...,1104.96,,,2026-11-29
+Computers,Lenovo Legion...,1104.55,,,2026-11-30
+Computers,Lenovo Legion...,1145.09,,,2026-12-01
+Computers,Lenovo Legion...,1102.13,,,2026-12-02
+Computers,Lenovo Legion...,1164.14,,,2026-12-03
+Computers,Lenovo Legion...,1162.37,,,2026-12-04
+Computers,Lenovo Legion...,1095.24,,,2026-12-05
+Computers,Lenovo Legion...,1184.32,,,2026-12-06
+Computers,Lenovo Legion...,1149.0,,,2026-12-07
+Computers,Asus ROG Strix...,1819.73,,,2026-11-24
+Computers,Asus ROG Strix...,1842.47,,,2026-11-25
+Computers,Asus ROG Strix...,1799.13,,,2026-11-26
+Computers,Asus ROG Strix...,1803.12,,,2026-11-27
+Computers,Asus ROG Strix...,1709.52,,,2026-11-28
+Computers,Asus ROG Strix...,1684.78,,,2026-11-29
+Computers,Asus ROG Strix...,1692.15,,,2026-11-30
+Computers,Asus ROG Strix...,1851.16,,,2026-12-01
+Computers,Asus ROG Strix...,1794.78,,,2026-12-02
+Computers,Asus ROG Strix...,1848.06,,,2026-12-03
+Computers,Asus ROG Strix...,1742.36,,,2026-12-04
+Computers,Asus ROG Strix...,1814.15,,,2026-12-05
+Computers,Asus ROG Strix...,1692.12,,,2026-12-06
+Computers,Asus ROG Strix...,1769.0,,,2026-12-07
+Laptops,Dell Inspiron 15,579.96,4.2,True,2026-11-24
+Laptops,Dell Inspiron 15,586.62,4.2,True,2026-11-25
+Laptops,Dell Inspiron 15,603.01,4.2,True,2026-11-26
+Laptops,Dell Inspiron 15,603.43,4.2,True,2026-11-27
+Laptops,Dell Inspiron 15,599.93,4.2,True,2026-11-28
+Laptops,Dell Inspiron 15,595.46,4.2,True,2026-11-29
+Laptops,Dell Inspiron 15,604.53,4.2,True,2026-11-30
+Laptops,Dell Inspiron 15,627.99,4.2,True,2026-12-01
+Laptops,Dell Inspiron 15,597.47,4.2,True,2026-12-02
+Laptops,Dell Inspiron 15,620.24,4.2,True,2026-12-03
+Laptops,Dell Inspiron 15,573.34,4.2,True,2026-12-04
+Laptops,Dell Inspiron 15,593.13,4.2,True,2026-12-05
+Laptops,Dell Inspiron 15,603.62,4.2,True,2026-12-06
+Laptops,Dell Inspiron 15,599.99,4.2,True,2026-12-07
+Laptops,HP Pavilion 14,657.81,4.3,True,2026-11-24
+Laptops,HP Pavilion 14,633.74,4.3,True,2026-11-25
+Laptops,HP Pavilion 14,643.44,4.3,True,2026-11-26
+Laptops,HP Pavilion 14,679.04,4.3,True,2026-11-27
+Laptops,HP Pavilion 14,659.67,4.3,True,2026-11-28
+Laptops,HP Pavilion 14,655.51,4.3,True,2026-11-29
+Laptops,HP Pavilion 14,621.73,4.3,True,2026-11-30
+Laptops,HP Pavilion 14,620.88,4.3,True,2026-12-01
+Laptops,HP Pavilion 14,631.23,4.3,True,2026-12-02
+Laptops,HP Pavilion 14,626.45,4.3,True,2026-12-03
+Laptops,HP Pavilion 14,681.43,4.3,True,2026-12-04
+Laptops,HP Pavilion 14,617.67,4.3,True,2026-12-05
+Laptops,HP Pavilion 14,641.27,4.3,True,2026-12-06
+Laptops,HP Pavilion 14,649.99,4.3,True,2026-12-07
+Laptops,Lenovo IdeaPad Slim 3,506.59,4.1,True,2026-11-24
+Laptops,Lenovo IdeaPad Slim 3,537.41,4.1,True,2026-11-25
+Laptops,Lenovo IdeaPad Slim 3,505.96,4.1,True,2026-11-26
+Laptops,Lenovo IdeaPad Slim 3,507.12,4.1,True,2026-11-27
+Laptops,Lenovo IdeaPad Slim 3,507.73,4.1,True,2026-11-28
+Laptops,Lenovo IdeaPad Slim 3,517.89,4.1,True,2026-11-29
+Laptops,Lenovo IdeaPad Slim 3,534.04,4.1,True,2026-11-30
+Laptops,Lenovo IdeaPad Slim 3,546.18,4.1,True,2026-12-01
+Laptops,Lenovo IdeaPad Slim 3,517.65,4.1,True,2026-12-02
+Laptops,Lenovo IdeaPad Slim 3,518.5,4.1,True,2026-12-03
+Laptops,Lenovo IdeaPad Slim 3,547.19,4.1,True,2026-12-04
+Laptops,Lenovo IdeaPad Slim 3,543.03,4.1,True,2026-12-05
+Laptops,Lenovo IdeaPad Slim 3,510.21,4.1,True,2026-12-06
+Laptops,Lenovo IdeaPad Slim 3,529.99,4.1,True,2026-12-07
+Laptops,ASUS Vivobook 15,597.76,4.4,False,2026-11-24
+Laptops,ASUS Vivobook 15,599.2,4.4,False,2026-11-25
+Laptops,ASUS Vivobook 15,561.3,4.4,False,2026-11-26
+Laptops,ASUS Vivobook 15,587.35,4.4,False,2026-11-27
+Laptops,ASUS Vivobook 15,562.4,4.4,False,2026-11-28
+Laptops,ASUS Vivobook 15,565.11,4.4,False,2026-11-29
+Laptops,ASUS Vivobook 15,579.64,4.4,False,2026-11-30
+Laptops,ASUS Vivobook 15,581.28,4.4,False,2026-12-01
+Laptops,ASUS Vivobook 15,578.77,4.4,False,2026-12-02
+Laptops,ASUS Vivobook 15,582.38,4.4,False,2026-12-03
+Laptops,ASUS Vivobook 15,563.35,4.4,False,2026-12-04
+Laptops,ASUS Vivobook 15,596.15,4.4,False,2026-12-05
+Laptops,ASUS Vivobook 15,567.11,4.4,False,2026-12-06
+Laptops,ASUS Vivobook 15,579.99,4.4,False,2026-12-07
+Laptops,Acer Aspire 5,728.88,4.0,True,2026-11-24
+Laptops,Acer Aspire 5,701.05,4.0,True,2026-11-25
+Laptops,Acer Aspire 5,686.25,4.0,True,2026-11-26
+Laptops,Acer Aspire 5,677.2,4.0,True,2026-11-27
+Laptops,Acer Aspire 5,698.95,4.0,True,2026-11-28
+Laptops,Acer Aspire 5,691.33,4.0,True,2026-11-29
+Laptops,Acer Aspire 5,708.61,4.0,True,2026-11-30
+Laptops,Acer Aspire 5,699.88,4.0,True,2026-12-01
+Laptops,Acer Aspire 5,667.58,4.0,True,2026-12-02
+Laptops,Acer Aspire 5,723.31,4.0,True,2026-12-03
+Laptops,Acer Aspire 5,668.61,4.0,True,2026-12-04
+Laptops,Acer Aspire 5,722.92,4.0,True,2026-12-05
+Laptops,Acer Aspire 5,721.88,4.0,True,2026-12-06
+Laptops,Acer Aspire 5,699.99,4.0,True,2026-12-07
+Laptops,Apple MacBook Air M2,1042.39,4.8,True,2026-11-24
+Laptops,Apple MacBook Air M2,1016.43,4.8,True,2026-11-25
+Laptops,Apple MacBook Air M2,966.05,4.8,True,2026-11-26
+Laptops,Apple MacBook Air M2,994.18,4.8,True,2026-11-27
+Laptops,Apple MacBook Air M2,993.93,4.8,True,2026-11-28
+Laptops,Apple MacBook Air M2,1013.22,4.8,True,2026-11-29
+Laptops,Apple MacBook Air M2,988.1,4.8,True,2026-11-30
+Laptops,Apple MacBook Air M2,1017.56,4.8,True,2026-12-01
+Laptops,Apple MacBook Air M2,970.38,4.8,True,2026-12-02
+Laptops,Apple MacBook Air M2,985.33,4.8,True,2026-12-03
+Laptops,Apple MacBook Air M2,1004.32,4.8,True,2026-12-04
+Laptops,Apple MacBook Air M2,992.76,4.8,True,2026-12-05
+Laptops,Apple MacBook Air M2,962.24,4.8,True,2026-12-06
+Laptops,Apple MacBook Air M2,999.99,4.8,True,2026-12-07
+Laptops,Lenovo ThinkPad E14,837.26,4.5,False,2026-11-24
+Laptops,Lenovo ThinkPad E14,815.29,4.5,False,2026-11-25
+Laptops,Lenovo ThinkPad E14,826.63,4.5,False,2026-11-26
+Laptops,Lenovo ThinkPad E14,788.59,4.5,False,2026-11-27
+Laptops,Lenovo ThinkPad E14,835.58,4.5,False,2026-11-28
+Laptops,Lenovo ThinkPad E14,824.99,4.5,False,2026-11-29
+Laptops,Lenovo ThinkPad E14,838.35,4.5,False,2026-11-30
+Laptops,Lenovo ThinkPad E14,775.78,4.5,False,2026-12-01
+Laptops,Lenovo ThinkPad E14,798.16,4.5,False,2026-12-02
+Laptops,Lenovo ThinkPad E14,790.86,4.5,False,2026-12-03
+Laptops,Lenovo ThinkPad E14,809.1,4.5,False,2026-12-04
+Laptops,Lenovo ThinkPad E14,780.01,4.5,False,2026-12-05
+Laptops,Lenovo ThinkPad E14,768.03,4.5,False,2026-12-06
+Laptops,Lenovo ThinkPad E14,799.99,4.5,False,2026-12-07
+Laptops,HP Victus Gaming 15,897.89,4.4,True,2026-11-24
+Laptops,HP Victus Gaming 15,912.54,4.4,True,2026-11-25
+Laptops,HP Victus Gaming 15,889.55,4.4,True,2026-11-26
+Laptops,HP Victus Gaming 15,943.86,4.4,True,2026-11-27
+Laptops,HP Victus Gaming 15,891.53,4.4,True,2026-11-28
+Laptops,HP Victus Gaming 15,881.97,4.4,True,2026-11-29
+Laptops,HP Victus Gaming 15,928.24,4.4,True,2026-11-30
+Laptops,HP Victus Gaming 15,896.99,4.4,True,2026-12-01
+Laptops,HP Victus Gaming 15,879.58,4.4,True,2026-12-02
+Laptops,HP Victus Gaming 15,880.77,4.4,True,2026-12-03
+Laptops,HP Victus Gaming 15,940.23,4.4,True,2026-12-04
+Laptops,HP Victus Gaming 15,941.55,4.4,True,2026-12-05
+Laptops,HP Victus Gaming 15,913.15,4.4,True,2026-12-06
+Laptops,HP Victus Gaming 15,899.99,4.4,True,2026-12-07
+Laptops,ASUS TUF Gaming F15,1075.65,4.6,True,2026-11-24
+Laptops,ASUS TUF Gaming F15,1123.24,4.6,True,2026-11-25
+Laptops,ASUS TUF Gaming F15,1068.83,4.6,True,2026-11-26
+Laptops,ASUS TUF Gaming F15,1080.42,4.6,True,2026-11-27
+Laptops,ASUS TUF Gaming F15,1104.58,4.6,True,2026-11-28
+Laptops,ASUS TUF Gaming F15,1089.12,4.6,True,2026-11-29
+Laptops,ASUS TUF Gaming F15,1083.6,4.6,True,2026-11-30
+Laptops,ASUS TUF Gaming F15,1152.14,4.6,True,2026-12-01
+Laptops,ASUS TUF Gaming F15,1063.71,4.6,True,2026-12-02
+Laptops,ASUS TUF Gaming F15,1112.51,4.6,True,2026-12-03
+Laptops,ASUS TUF Gaming F15,1049.23,4.6,True,2026-12-04
+Laptops,ASUS TUF Gaming F15,1055.08,4.6,True,2026-12-05
+Laptops,ASUS TUF Gaming F15,1068.09,4.6,True,2026-12-06
+Laptops,ASUS TUF Gaming F15,1099.99,4.6,True,2026-12-07
+Laptops,Dell Vostro 3520,577.03,4.0,True,2026-11-24
+Laptops,Dell Vostro 3520,562.44,4.0,True,2026-11-25
+Laptops,Dell Vostro 3520,570.23,4.0,True,2026-11-26
+Laptops,Dell Vostro 3520,525.21,4.0,True,2026-11-27
+Laptops,Dell Vostro 3520,559.97,4.0,True,2026-11-28
+Laptops,Dell Vostro 3520,546.69,4.0,True,2026-11-29
+Laptops,Dell Vostro 3520,545.39,4.0,True,2026-11-30
+Laptops,Dell Vostro 3520,561.44,4.0,True,2026-12-01
+Laptops,Dell Vostro 3520,539.45,4.0,True,2026-12-02
+Laptops,Dell Vostro 3520,550.73,4.0,True,2026-12-03
+Laptops,Dell Vostro 3520,536.83,4.0,True,2026-12-04
+Laptops,Dell Vostro 3520,544.02,4.0,True,2026-12-05
+Laptops,Dell Vostro 3520,551.82,4.0,True,2026-12-06
+Laptops,Dell Vostro 3520,549.99,4.0,True,2026-12-07
+Laptops,Acer Nitro 5,917.49,4.5,False,2026-11-24
+Laptops,Acer Nitro 5,928.73,4.5,False,2026-11-25
+Laptops,Acer Nitro 5,942.43,4.5,False,2026-11-26
+Laptops,Acer Nitro 5,947.4,4.5,False,2026-11-27
+Laptops,Acer Nitro 5,978.49,4.5,False,2026-11-28
+Laptops,Acer Nitro 5,963.57,4.5,False,2026-11-29
+Laptops,Acer Nitro 5,955.93,4.5,False,2026-11-30
+Laptops,Acer Nitro 5,985.13,4.5,False,2026-12-01
+Laptops,Acer Nitro 5,921.24,4.5,False,2026-12-02
+Laptops,Acer Nitro 5,912.38,4.5,False,2026-12-03
+Laptops,Acer Nitro 5,939.89,4.5,False,2026-12-04
+Laptops,Acer Nitro 5,915.52,4.5,False,2026-12-05
+Laptops,Acer Nitro 5,955.31,4.5,False,2026-12-06
+Laptops,Acer Nitro 5,949.99,4.5,False,2026-12-07
+Laptops,MSI Modern 14,735.37,4.2,True,2026-11-24
+Laptops,MSI Modern 14,703.1,4.2,True,2026-11-25
+Laptops,MSI Modern 14,745.76,4.2,True,2026-11-26
+Laptops,MSI Modern 14,734.12,4.2,True,2026-11-27
+Laptops,MSI Modern 14,724.38,4.2,True,2026-11-28
+Laptops,MSI Modern 14,760.47,4.2,True,2026-11-29
+Laptops,MSI Modern 14,755.97,4.2,True,2026-11-30
+Laptops,MSI Modern 14,709.62,4.2,True,2026-12-01
+Laptops,MSI Modern 14,705.65,4.2,True,2026-12-02
+Laptops,MSI Modern 14,760.32,4.2,True,2026-12-03
+Laptops,MSI Modern 14,704.97,4.2,True,2026-12-04
+Laptops,MSI Modern 14,748.77,4.2,True,2026-12-05
+Laptops,MSI Modern 14,716.3,4.2,True,2026-12-06
+Laptops,MSI Modern 14,729.99,4.2,True,2026-12-07
+Laptops,Samsung Galaxy Book 4,838.19,4.3,True,2026-11-24
+Laptops,Samsung Galaxy Book 4,854.56,4.3,True,2026-11-25
+Laptops,Samsung Galaxy Book 4,886.2,4.3,True,2026-11-26
+Laptops,Samsung Galaxy Book 4,807.67,4.3,True,2026-11-27
+Laptops,Samsung Galaxy Book 4,821.28,4.3,True,2026-11-28
+Laptops,Samsung Galaxy Book 4,868.71,4.3,True,2026-11-29
+Laptops,Samsung Galaxy Book 4,841.02,4.3,True,2026-11-30
+Laptops,Samsung Galaxy Book 4,831.95,4.3,True,2026-12-01
+Laptops,Samsung Galaxy Book 4,889.34,4.3,True,2026-12-02
+Laptops,Samsung Galaxy Book 4,829.93,4.3,True,2026-12-03
+Laptops,Samsung Galaxy Book 4,868.19,4.3,True,2026-12-04
+Laptops,Samsung Galaxy Book 4,889.45,4.3,True,2026-12-05
+Laptops,Samsung Galaxy Book 4,872.32,4.3,True,2026-12-06
+Laptops,Samsung Galaxy Book 4,849.99,4.3,True,2026-12-07
+Laptops,Lenovo Yoga Slim 6,918.84,4.5,True,2026-11-24
+Laptops,Lenovo Yoga Slim 6,920.08,4.5,True,2026-11-25
+Laptops,Lenovo Yoga Slim 6,927.46,4.5,True,2026-11-26
+Laptops,Lenovo Yoga Slim 6,879.4,4.5,True,2026-11-27
+Laptops,Lenovo Yoga Slim 6,911.39,4.5,True,2026-11-28
+Laptops,Lenovo Yoga Slim 6,927.25,4.5,True,2026-11-29
+Laptops,Lenovo Yoga Slim 6,934.93,4.5,True,2026-11-30
+Laptops,Lenovo Yoga Slim 6,936.51,4.5,True,2026-12-01
+Laptops,Lenovo Yoga Slim 6,936.34,4.5,True,2026-12-02
+Laptops,Lenovo Yoga Slim 6,863.78,4.5,True,2026-12-03
+Laptops,Lenovo Yoga Slim 6,888.87,4.5,True,2026-12-04
+Laptops,Lenovo Yoga Slim 6,896.07,4.5,True,2026-12-05
+Laptops,Lenovo Yoga Slim 6,935.24,4.5,True,2026-12-06
+Laptops,Lenovo Yoga Slim 6,899.99,4.5,True,2026-12-07
+Laptops,HP Envy x360,1041.51,4.6,False,2026-11-24
+Laptops,HP Envy x360,1025.31,4.6,False,2026-11-25
+Laptops,HP Envy x360,999.58,4.6,False,2026-11-26
+Laptops,HP Envy x360,1027.81,4.6,False,2026-11-27
+Laptops,HP Envy x360,1079.47,4.6,False,2026-11-28
+Laptops,HP Envy x360,999.61,4.6,False,2026-11-29
+Laptops,HP Envy x360,1014.81,4.6,False,2026-11-30
+Laptops,HP Envy x360,1030.14,4.6,False,2026-12-01
+Laptops,HP Envy x360,1053.35,4.6,False,2026-12-02
+Laptops,HP Envy x360,1035.61,4.6,False,2026-12-03
+Laptops,HP Envy x360,1090.17,4.6,False,2026-12-04
+Laptops,HP Envy x360,1019.28,4.6,False,2026-12-05
+Laptops,HP Envy x360,1056.46,4.6,False,2026-12-06
+Laptops,HP Envy x360,1049.99,4.6,False,2026-12-07
